@@ -1,0 +1,6 @@
+Zone,Rotary_Rated_%,Rotary_Burst_%,Linear_Rated_%,Linear_Burst_%
+Z1_Maxwell_EndPull,42.1,61.2,24.3,42.8
+Z2_Core_Magnetostriction,3.9,3.8,1.8,1.8
+Z3_Lorentz_PWM_Ripple,37.5,27.8,47.9,43.4
+Z4_Mount_Guideway_H,16.4,7.2,26.1,12.1
+Baseline_RSS_Proxy,1.11,1.677,1.214,1.786
