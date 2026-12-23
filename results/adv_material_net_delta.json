@@ -1,0 +1,46 @@
+{
+  "version": "1.0.0",
+  "cooling_12k_rpm": "liquid_cooling_jacket",
+  "results": [
+    {
+      "Branch": "Rotary (rated)",
+      "Base_RSS": 1.11,
+      "Adv_RSS": 0.816,
+      "Net_dB_Nom": -2.67,
+      "Net_dB_Str": -2.97,
+      "Loss_Delta_pct": 36.5
+    },
+    {
+      "Branch": "Rotary (burst)",
+      "Base_RSS": 1.725,
+      "Adv_RSS": 1.429,
+      "Net_dB_Nom": -1.64,
+      "Net_dB_Str": -1.83,
+      "Loss_Delta_pct": 10.2
+    },
+    {
+      "Branch": "Rotary (12k)",
+      "Base_RSS": 1.673,
+      "Adv_RSS": 1.211,
+      "Net_dB_Nom": -2.81,
+      "Net_dB_Str": -3.04,
+      "Loss_Delta_pct": -15.5
+    },
+    {
+      "Branch": "Linear (rated)",
+      "Base_RSS": 1.212,
+      "Adv_RSS": 0.709,
+      "Net_dB_Nom": -4.65,
+      "Net_dB_Str": -5.05,
+      "Loss_Delta_pct": 42.2
+    },
+    {
+      "Branch": "Linear (burst)",
+      "Base_RSS": 1.78,
+      "Adv_RSS": 1.262,
+      "Net_dB_Nom": -2.99,
+      "Net_dB_Str": -3.33,
+      "Loss_Delta_pct": 42.2
+    }
+  ]
+}
