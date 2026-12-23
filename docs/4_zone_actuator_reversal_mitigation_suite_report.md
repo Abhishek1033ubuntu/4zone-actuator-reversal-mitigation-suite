@@ -1,7 +1,7 @@
 # Comprehensive Engineering Report: 4-Zone Actuation Baseline, Sensitivity, Zero-Derate Mitigation & 12k RPM Advanced-Material Evaluation
 
 **Repository Name:** `4zone-actuator-reversal-mitigation-suite`  
-**Author:** Abhishek Singh  
+**Author:** Abhishek Singh | UIDAI: 9414 9122 9013   
 **Affiliation:** Independent Researcher (No Institutional Affiliation; Non-Mechanical-Engineering Background)  
 **Identifiers:** ORCID `0009-0004-6913-096X` | GitHub `Abhishek1033ubuntu` | Support `https://www.paypal.me/Abhishek1033ubuntu`  
 **AI Computational Collaborator:** Google Gemini (Colab Python / NumPy / Pandas / Matplotlib modeling & verification)  
