@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "4-Zone Actuator Reversal Mitigation Suite: Zero-Derate Multi-Physics Analysis for Rotary AC Servomotors and Direct-Drive Linear Actuators"
+message: "If you use this software, simulation suite, or technical report, please cite it using the metadata below."
+type: software
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: "abhishek1033@gmail.com"
+    city: "Rewa"
+    region: "Madhya Pradesh"
+    country: "IN"
+repository-code: "https://github.com/Abhishek1033ubuntu/4zone-actuator-reversal-mitigation-suite"
+keywords:
+  - "rotary AC servomotor"
+  - "direct-drive linear actuator"
+  - "vibro-acoustic mitigation"
+  - "zero torque derate"
+  - "4-zone multi-physics"
+  - "liquid cooling"
+  - "12000 RPM"
+abstract: >-
+  A reproducible Python/Colab 4-Zone diagnostic and zero-derate mitigation suite
+  for compact industrial rotary AC servomotors and direct-drive ironcore linear
+  electromagnetic actuators operating up to the burst-nominal zone, extended with
+  a 12,000 RPM liquid-cooled advanced-material stack evaluation.
