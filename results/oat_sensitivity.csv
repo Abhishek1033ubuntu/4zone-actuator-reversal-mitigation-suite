@@ -1,0 +1,13 @@
+Branch,Lever,Rated_dB,Burst_dB
+Rotary,Z3: PWM 8 -> 16 kHz,-1.44,-1.02
+Rotary,Z3: Slot potting 1.0x -> 2.5x,-1.11,-0.79
+Rotary,Z1: Flux derate 1.05 -> 0.90 T,-0.94,-1.44
+Rotary,Z4: Mount damping η 0.02 -> 0.06,-0.5,-0.21
+Rotary,Z1: Skew 0 -> 15 deg,-0.1,-0.14
+Rotary,Z2: Core B_sat 1.90 -> 2.15 T,0.0,0.0
+Linear,Z3: PWM 12 -> 24 kHz,-1.93,-1.71
+Linear,Z3: Bobbin stiffness 1.0x -> 2.5x,-1.47,-1.31
+Linear,Z4: Guide damping η 0.025 -> 0.075,-0.83,-0.36
+Linear,Z4: Flex-harness decouple 1.0 -> 0.65,-0.71,-0.31
+Linear,Z1: End-effect trim 1.15 -> 0.90,-0.43,-0.79
+Linear,Z2: Core B_sat 1.90 -> 2.15 T,0.0,0.0
