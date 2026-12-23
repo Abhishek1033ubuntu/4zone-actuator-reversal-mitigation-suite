@@ -1,0 +1,7 @@
+Case,Rated_dB,Burst_Nom_dB,Burst_Stressed_dB,Margin_vs_minus1_5_dB
+Rotary Optimal (2.0x damp),-2.32,-1.53,-0.23,-1.27
+Rotary Backup (3.0x damp),-2.52,-1.61,-0.32,-1.18
+Rotary High-PWM (3.0x damp),-2.76,-1.74,-0.48,-1.02
+Linear Optimal (1.0x guide, h=0.65),-2.51,-1.75,-0.27,-1.23
+Linear Backup (2.0x guide, h=0.65),-2.97,-1.92,-0.47,-1.03
+Linear Backup (3.0x guide, h=0.65),-3.13,-1.98,-0.54,-0.96
