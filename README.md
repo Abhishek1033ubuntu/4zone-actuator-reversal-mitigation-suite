@@ -6,7 +6,8 @@
 [![Colab](https://img.shields.io/badge/Google-Colab_Verified-F9AB00.svg?logo=googlecolab&logoColor=white)](sim_4zone_actuator_suite.py)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
 [![AI Collaborator](https://img.shields.io/badge/AI_Collaborator-Google_Gemini-8E75B2.svg?logo=googlegemini&logoColor=white)](#ai-collaboration--credits)
-[![Sponsor](https://img.shields.io/badge/Support-PayPal.me-00457C.svg?logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)
+[![Sponsor](https://img.shields.io/badge/Support-PayPal.me-00457C.svg?logo=paypal&logoColor=white)](https://www.paypal.me/Abhishek1033ubuntu)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25577051-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25577051)  
 
 A verifiable, zero-derate **4-Zone multi-physics diagnostic and mitigation suite** for **compact industrial rotary AC servomotors** and **direct-drive linear electromagnetic actuators** operating up to—and including—the **burst-nominal regime**, plus a **12,000 RPM liquid-cooled high-speed extension**.
 
