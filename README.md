@@ -21,6 +21,10 @@ A verifiable, zero-derate **4-Zone multi-physics diagnostic and mitigation suite
 
 ---
 
+![4-Zone Actuator Reversal Mitigation Suite Overview](figures/4zone_actuator_mitigation_overview.png)
+
+---
+
 ## Original Case Study & International Standards / References
 
 This study is anchored in published international standards and commercial industrial actuator envelopes:
@@ -78,14 +82,13 @@ Total vibro-acoustic response is evaluated via Root-Sum-Square (RSS) weighting a
 
 ---
 
-## Similar Case Studies & Related Work (Abhishek1033ubuntu)
+## Similar International Case Studies & Related Works
 
-Explore companion multi-physics mitigation suites from the same author portfolio:
-
-* [Industrial Ducting Acoustic & Harmonic Mitigation](https://github.com/Abhishek1033ubuntu?tab=repositories) — Zone-pruned vibro-acoustic resonance control with supply-chain-preserving hardware.
-* [Hydraulic Servo-Valve Spool Stiction Mitigation](https://github.com/Abhishek1033ubuntu?tab=repositories) — Zero-redesign, COTS drop-in boundary mitigation achieving `0.45% FS` hysteresis.
-* [Wide-Bandgap SiC/GaN Switching Loss & ZVS Mitigation](https://github.com/Abhishek1033ubuntu?tab=repositories) — High-frequency inverter loss and EMI trade-offs supporting `24 kHz+` actuator drives.
-
+* **PMSM E-NVH & Rotor Skew Modeling:** [KTH DiVA — *Vibration and Acoustic Analysis of Permanent Magnet Synchronous Motors*](https://kth.diva-portal.org/smash/get/diva2:2095908/FULLTEXT01.pdf) — Multi-physics electromagnetic-to-structural vibration and acoustic modeling with rotor-skew validation.
+* **High-Frequency PWM Acoustic Suppression:** [Chinese Journal of Electrical Engineering (CJEE) — *Review of High-Frequency PWM Acoustic Noise Suppression*](https://www.sciopen.com/article/10.23919/CJEE.2024.000078) — Reviews carrier-frequency, modulation, and switching-loss trade-offs for inverter-fed motor noise.
+* **Direct-Drive Linear Force Ripple & Cogging Compensation:** [Tecnotion R&D — *Accurate Cogging and Linear Ripple Models for Parametrized Feed Forward*](https://www.tecnotion.com/wp-content/uploads/2022/07/accurate-cogging-and-linear-ripple-models-for.pdf) — Separates position-dependent detent/cogging from current-dependent ripple in iron-core linear motors.
+* **Position-Based Cogging & Ripple Minimization:** [Robotics: Science and Systems (RSS) — *Cogging Torque Ripple Minimization via Position-Based Waveform Compensation*](https://www.roboticsproceedings.org/rss10/p42.pdf) — Direct-drive servo torque-ripple reduction without mechanical gearboxes.
+  
 ---
 
 ## AI Collaboration & Credits
